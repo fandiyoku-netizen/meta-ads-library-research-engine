@@ -2,7 +2,8 @@
 
 A lightweight, browser-based **Growth Engineering & Competitor Intelligence API** built with **Python, FastAPI, Pydantic, and Pandas** in Google Colab. Designed to programmatically fetch, analyze, and visualize active competitor ads from the **Meta Ad Library API** to identify high-longevity ("Winning") creative patterns.
 
-![Competitor Ad Longevity & Platform Distribution](meta_ads_visualization.png)
+<img width="1256" height="528" alt="Screenshot 2026-12-08 12 09 21" src="https://github.com/user-attachments/assets/d7463e45-08ef-4aef-9bc1-5ca8b24c0bf9" />
+
 
 ---
 
