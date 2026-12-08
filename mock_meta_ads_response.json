@@ -1,0 +1,81 @@
+{
+  "data": [
+    {
+      "id": "1049283746501",
+      "page_name": "GlowLab Skincare UK",
+      "ad_creative_bodies": [
+        "Still struggling with dry winter skin? Our 5% Niacinamide Barrier Serum restores hydration in 72 hours. Get 25% off your first bundle today."
+      ],
+      "ad_delivery_start_time": "2026-11-05T09:15:00+0000",
+      "publisher_platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "eu_total_reach": 84500,
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1049283746501"
+    },
+    {
+      "id": "1049283746502",
+      "page_name": "DermaPure Essentials",
+      "ad_creative_bodies": [
+        "Dermatologist-tested Vitamin C Serum that brightens dull skin without irritation. Over 12,000 5-star reviews in the UK."
+      ],
+      "ad_delivery_start_time": "2026-11-10T14:30:00+0000",
+      "publisher_platforms": [
+        "instagram",
+        "facebook",
+        "messenger"
+      ],
+      "eu_total_reach": 112300,
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1049283746502"
+    },
+    {
+      "id": "1049283746503",
+      "page_name": "Botanica Skin Studio",
+      "ad_creative_bodies": [
+        "Why 3-step routines outperform 10-step routines. Simplify your morning skincare with our clinically proven Peptide Moisturizer."
+      ],
+      "ad_delivery_start_time": "2026-11-15T11:00:00+0000",
+      "publisher_platforms": [
+        "facebook",
+        "audience_network"
+      ],
+      "eu_total_reach": 56200,
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1049283746503"
+    },
+    {
+      "id": "1049283746504",
+      "page_name": "Lumina Clinical",
+      "ad_creative_bodies": [
+        "Wake up to visibly smoother skin. Our encapsulated Retinol Night Cream delivers zero redness\u2014try risk-free for 60 days."
+      ],
+      "ad_delivery_start_time": "2026-11-19T08:45:00+0000",
+      "publisher_platforms": [
+        "instagram"
+      ],
+      "eu_total_reach": 41900,
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1049283746504"
+    },
+    {
+      "id": "1049283746505",
+      "page_name": "ClearSkin Direct",
+      "ad_creative_bodies": [
+        "Tired of breakouts returning every week? See why 45,000+ customers switched to our gentle Salicylic Acid Cleanser."
+      ],
+      "ad_delivery_start_time": "2026-11-22T16:20:00+0000",
+      "publisher_platforms": [
+        "facebook",
+        "instagram",
+        "messenger"
+      ],
+      "eu_total_reach": 67800,
+      "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1049283746505"
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "MAZDZD",
+      "after": "NQZDZD"
+    }
+  }
+}
